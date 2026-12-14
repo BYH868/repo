@@ -14,3 +14,20 @@ Size: 6070372
 MD5sum: f44d8faf40cbe80490ff9814d8799f4a
 SHA1: ecf894b022f509a91c35e63d2ed170c23f2699d5
 SHA256: 7ef4087d3159052416e1f95b279047694d5f3c9181068f5ba1ba29d3f7b35d59
+
+Package: zhuti.ios.ios26
+Version: 1.0
+Section: 系统主题
+Maintainer: 图标
+Depends: com.spark.snowboard, com.spark.snowboard.ui
+Architecture: iphoneos-arm64e
+Name: iOS26图标
+Author: 啊豪
+Sponsor: 主题图标
+Icon: https://s41.ax1x.com/2026/12/12/pup5eoQ.png
+Description: 系统图标
+Filename: debs/zhuti.ios.ios26_1.0_iphoneos-arm64e.deb
+Size: 2467630
+MD5sum: 2116238c3e84a5bf74f3c03d9b9a3388
+SHA1: 8fa37cb4639e6f55fc936f3d1c3757856ff04156
+SHA256: 242f05dee96d3da84f75cbfc167187d62b708f102da80ce234506a22ed2d374a
