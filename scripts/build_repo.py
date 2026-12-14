@@ -27,8 +27,8 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEBS = os.path.join(ROOT, "debs")
 
-ORIGIN = "啊豪 的源"
-DESCRIPTION = "啊豪 的个人 Sileo 源"
+ORIGIN = "堆堆 的源"
+DESCRIPTION = "堆堆 的个人 Sileo 源"
 ARCHITECTURES = "iphoneos-arm iphoneos-arm64 iphoneos-arm64e"
 TARGET_ARCH = "iphoneos-arm64e"
 
