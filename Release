@@ -1,11 +1,11 @@
-Origin: BYH868 的源
-Label: BYH868 的源
+Origin: 啊豪 的源
+Label: 啊豪 的源
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: BYH868 的个人 Sileo 源，运行于 iPad Pro 2021 / roothide
+Description: 啊豪 的个人 Sileo 源，运行于 iPad Pro 2021 / roothide
 MD5Sum:
  9ced545ca31800012637b84980e322ed 493 Packages
  be6fe37a8efd01ca9d29ad9afc1d9bfc 393 Packages.bz2
