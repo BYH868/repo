@@ -15,6 +15,19 @@ MD5sum: f44d8faf40cbe80490ff9814d8799f4a
 SHA1: ecf894b022f509a91c35e63d2ed170c23f2699d5
 SHA256: 7ef4087d3159052416e1f95b279047694d5f3c9181068f5ba1ba29d3f7b35d59
 
+Package: com.ahao.selftest
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 啊豪 <a@b.c>
+Section: Tweaks
+Description: 自动索引测试包，稍后删除
+Name: 自动索引自检
+Filename: debs/com.ahao.selftest_0.0.1_iphoneos-arm64e.deb
+Size: 606
+MD5sum: 151a5dd3d032a52f56d1b529ea0545ae
+SHA1: 2d011ad544c66dba56bad6ea7cd1e6520e021cf7
+SHA256: 28c9509b6da2dfa352052d5231d93a67e67b69d5c5c3ee77bf443aef04082e0c
+
 Package: zhuti.ios.ios26
 Version: 1.0
 Section: 系统主题
