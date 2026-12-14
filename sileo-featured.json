@@ -5,13 +5,11 @@
   "banners": [
     {
       "url": "https://byh868.github.io/repo/banner1.png",
-      "title": "啊豪 的源 · AppTools 15-17",
       "package": "com.flex2areo.apptools15rootless",
       "hideShadow": false
     },
     {
       "url": "https://byh868.github.io/repo/banner2.png",
-      "title": "AppTools 15-17 (Rootless) v2.9.5",
       "package": "com.flex2areo.apptools15rootless",
       "hideShadow": false
     }
