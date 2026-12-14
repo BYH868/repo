@@ -15,6 +15,510 @@ MD5sum: f44d8faf40cbe80490ff9814d8799f4a
 SHA1: ecf894b022f509a91c35e63d2ed170c23f2699d5
 SHA256: 7ef4087d3159052416e1f95b279047694d5f3c9181068f5ba1ba29d3f7b35d59
 
+Package: byg.iosios.net.3dappversionspoofer
+Version: 2.1.1-1
+Section: 杂七杂八
+Maintainer: 搬运工
+Depends: com.opa334.altlist
+Architecture: iphoneos-arm64
+Installed-Size: 492
+Name: 伪装版本号
+Author: 0xkuj
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs自定义修改软件版本号，可以开启长按软件图标修改软件版本号以达到解决app内部检测更新问题，不保证所有APP都生效，自行尝试！系统版本号也可进行伪装，有什么用自己去研究！搬运工源，搬你所想！
+Filename: debs/byg.iosios.net.3dappversionspoofer_2.1.1-1_iphoneos-arm64.deb
+Size: 84596
+MD5sum: bbe72e5b1520764c08e9f2daca1ef074
+SHA1: 32b9d180394f4aee5b3586284237a4a0409504cf
+SHA256: 1fb5ac6e5739c38e325b37251c4d0377695c294cc9e256a1f1d9d78ad98f8399
+
+Package: byg.iosios.net.ersatz
+Version: 1.0.1
+Section: 系统增强
+Maintainer: 搬运工
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Installed-Size: 504
+Name: Ersatz替换文字-Rootless
+Author: Skitty
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Replace any text, system-wide! 全局替换任意位置的文字。可以用来自己汉化插件，也可以改自己想要显示的文字！
+Filename: debs/byg.iosios.net.ersatz_1.0.1_iphoneos-arm64.deb
+Size: 75264
+MD5sum: 5bfade5b465cc8356194b879c9dcd8f9
+SHA1: cc7cacead6d35490c95812d428a4eada1021908c
+SHA256: 921cf576a6e5e465cb13c7b0d1e6c36179d0d214c9399df6212def7375f588e1
+
+Package: byg.iosios.net.filzacrack-rootless
+Version: 1.1-9
+Section: 软件破解
+Maintainer: 搬运工
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Installed-Size: 120
+Name: Filza 破解插件-Rootless
+Author: Netskao
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Filza unlock full functionality, the main program please install in the official source Filza破解插件，请自行安装filza文件管理器，本插件只是破解插件！
+Filename: debs/byg.iosios.net.filzacrack-rootless_1.1-9_iphoneos-arm64.deb
+Size: 36252
+MD5sum: d8a9c460f56e95529efdcf5f812f99a4
+SHA1: 988f57f6b36f547951497ecb7a041871532aaec0
+SHA256: d9fb64ef39c4f753aab75cf77b58d222d974cd648171cd1b221548f1ab965e51
+
+Package: byg.iosios.net.lowpowerbannertips-rootless
+Version: 1.1-3
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Installed-Size: 200
+Name: 低电量通知横幅-Rootless
+Author: Netskao
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 将低电量弹窗改为横幅提示样式
+Filename: debs/byg.iosios.net.lowpowerbannertips-rootless_1.1-3_iphoneos-arm64.deb
+Size: 14576
+MD5sum: afc9458d9be465f9f1153bec513c68f8
+SHA1: de4a5e6b4b49729a4c6ca76dc21b500b56d2c1ef
+SHA256: c0444c30f16833709f1222f72ee79fdc0e7ab94c07095a85ab408384fb883882
+
+Package: byg.iosios.net.preferences.rootless
+Version: 0.0.1-103
+Section: 自研插件
+Maintainer: 搬运工
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Installed-Size: 152
+Name: 屏蔽设置重要提醒
+Author: xybp888
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 禁止在设置页面显示维修记录，例如更换电池的提醒、屏幕等；更换第三方电池后，开启显示正常电池健康值；屏蔽关于本机显示未知部件记录；屏蔽设置显示“红1”以及电池更新提醒信息；屏蔽设置系统 OTA 升级显示“红1”提醒信息；本插件免费使用，安装即可生效，无设置；本插件在 16.5 多巴胺越狱环境下测试通过，其他系统自行测试。搬运工源，永久免费！搬你所想！
+Filename: debs/byg.iosios.net.preferences.rootless_0.0.1-103_iphoneos-arm64.deb
+Size: 17958
+MD5sum: 74e413139d77213c6b997704c49b6f7a
+SHA1: e571b27c4b1652e350cf89912fbf5a5d9504fd51
+SHA256: 45154dfc2d7b0f597b8ca9fc466b1de3311cf48b0a67bc485a299dfc450bc2a3
+
+Package: byg.iosios.net.settingsrevamp
+Version: 3.0.1-1
+Section: 插件依赖
+Maintainer: 搬运工
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, preferenceloader.rootless.tops, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, preferenceloader.rootless.top,com.hk.settingsrevamp.cn.rl
+Architecture: iphoneos-arm64
+Installed-Size: 888
+Name: SettingsRevamp-设置归类
+Author: SOPPPra
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: Customize the ios settings page插件设置归类，一款将插件归类，美化系统设置的插件，已最新汉化，无需汉化包！可以更换设置背景图片，把插件归纳到一起！具体可以观看插件介绍，非常的nice！后续有更新，等搬运工源第一时间更新！2.1.1旧版本搬运工源群文件里有！
+Filename: debs/byg.iosios.net.settingsrevamp_3.0.1-1_iphoneos-arm64.deb
+Size: 447534
+MD5sum: 364cd88c9d5f6e32b4ed195be2da967f
+SHA1: 13cd1d1afaf643fd30d9ecf98f9a74a20cf49f9f
+SHA256: 5839ee76122a25d66f12d314d630205594cdf761b5cd69d32b61de865d6419ff
+
+Package: byg.iosios.net.vcam-rootless
+Version: 1.0.0
+Section: 杂七杂八
+Maintainer: 搬运工
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Installed-Size: 288
+Name: 虚拟摄像头-Rootless
+Author: trizau
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 虚拟摄像头多巴胺版本请勿用于违法！如果无效，就是插件无效了，可以卸载了！
+Filename: debs/byg.iosios.net.vcam-rootless_1.0.0_iphoneos-arm64.deb
+Size: 51550
+MD5sum: 25aaf6cd1f1ac9688d7e19d8a16292a8
+SHA1: 817c71158ad995d73ff70ccb826e478e469d2046
+SHA256: e061ff69e1a98ad938ba97a1d6662e548c2b434497d6d85a89c7a32f9a02494d
+
+Package: com.charlieleung.liquidify
+Name: 88液态玻璃
+Description: 88液态玻璃
+Maintainer: 一刀
+Author: 一刀
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.3.7-4
+Installed-Size: 40967
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/LiquidAss.png
+Filename: debs/com.charlieleung.liquidify_1.3.7-4_iphoneos-arm64e.deb
+Size: 10538308
+MD5sum: 923c9e563317f50f10939e425962b9f8
+SHA1: 5238b97fe760f509d69d82d74ff01adabea8a019
+SHA256: f0605c6650afd8a6e8b3c75484c7bb79422289cf055b2c59a5a4ff14740fd7ba
+
+Package: com.dy778.douyin
+Name: DY778
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Maintainer: DY778
+Author: DY778
+Section: Tweaks
+Depends: firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Version: 1.1-4
+Installed-Size: 5932
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.dy778.douyin_1.1-4_iphoneos-arm64e.deb
+Size: 1889692
+MD5sum: 3138d8312b5615b2dd6fe0d60d725df1
+SHA1: 8cbf3c565abc414f197c26603adebfd315b8211e
+SHA256: 38c41c28736a41919abb444d7d9d16f1f8e084e88eb6995283bd4fbfc1582ba2
+
+Package: com.evgeniy558.controlcenter18
+Name: ControlCenter18
+Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
+ ControlCenter18 brings the full iOS 18 Control Center to iOS 16 and 17. It's not a theme or a reskin: modules, pages and gestures work the same way they do on iOS 18.
+ .
+ iPhone only. iPad is not supported.
+ .
+ Pages and Customizable Modules
+ Control Center is no longer limited to a single page. Add as many pages as you like and move between them with a swipe or with the indicator on the side. Every module is customizable: change the size of any module to 1×1, 1×2 or 2×2. Some modules, such as the player, can be resized even more flexibly.
+ .
+ Editing Right in Control Center
+ Tap "+" in the top-left corner of the screen or press and hold an empty spot to enter edit mode. Move modules or remove the ones you don't need right in Control Center, with no need to open Settings.
+ .
+ Connectivity Module
+ Wi-Fi, Bluetooth, AirDrop, Cellular Data, Personal Hotspot, VPN and Airplane Mode are all together in the new Connectivity module. Open the module to see all of its buttons as a list.
+ .
+ Player
+ The player module now shows the album artwork, with a soft glow around it that matches the colors of the song that's playing, just like on iOS 18.
+ .
+ Everything Else
+ Focus, Flashlight, Timer, Calculator, Camera, Code Scanner, Silent Mode, Hearing and other system modules are redrawn in the iOS 18 style. Shortcut and Open App controls are included too, and Settings › Control Center looks like it does on iOS 18, including "Reset Control Center".
+ .
+ Settings
+ You'll find the tweak in Settings › ControlCenter18. It's turned off after installation, so turn it on and respring. There you can also save your layout as a preset to import later, and if SpringBoard ever crashes, send us the crash log in one tap (logs are kept for 3 days).
+ .
+ Before You Start
+ Turn off other tweaks that change Control Center: themes, module styles and custom layouts. ControlCenter18 draws the whole Control Center itself, so they will conflict.
+ .
+ This is a beta. If something doesn't work, send us the crash log from the settings and we'll fix it.
+ .
+ ControlCenter18 переносит полноценный пункт управления из iOS 18 на iOS 16 и 17. Это не тема и не перерисовка: модули, страницы и жесты работают так же, как на iOS 18.
+ .
+ Только iPhone. iPad не поддерживается.
+ .
+ Страницы и настраиваемые модули
+ Пункт управления больше не ограничен одной страницей. Добавляйте сколько угодно страниц и удобно переключайтесь между ними свайпами или с помощью индикатора сбоку. Каждый модуль настраивается: у любого модуля можно изменить размер на 1×1, 1×2 или 2×2. А у некоторых модулей, например у плеера, размер настраивается ещё гибче.
+ .
+ Редактирование прямо в шторке
+ Нажмите «+» в левом верхнем углу экрана или зажмите свободное место, чтобы войти в режим редактирования. Перемещайте модули и убирайте ненужные прямо в пункте управления — заходить для этого в настройки не нужно.
+ .
+ Модуль связи
+ Wi-Fi, Bluetooth, AirDrop, сотовые данные, режим модема, VPN и авиарежим собраны в новом модуле связи. Откройте модуль, чтобы увидеть все его кнопки в виде списка.
+ .
+ Плеер
+ Модуль плеера теперь показывает обложку, а вокруг неё — лёгкое свечение в цвет проигрываемой песни, точно так же, как на iOS 18.
+ .
+ Всё остальное
+ Фокусирование, фонарик, таймер, калькулятор, камера, сканер кода, бесшумный режим, слух и другие системные модули перерисованы в стиле iOS 18. Есть и элементы управления «Быстрая команда» и «Открыть приложение», а раздел «Настройки» › «Пункт управления» выглядит так же, как в iOS 18, вместе с кнопкой «Сбросить пункт управления».
+ .
+ Настройки
+ Твик находится в разделе «Настройки» › «ControlCenter18». После установки он выключен — включите его и сделайте респринг. Там же можно сохранить пресет, импортировать, а ещё отправить нам крашлог.
+ .
+ Перед началом
+ Отключите другие твики, которые меняют пункт управления: темы, стили модулей и собственные раскладки. ControlCenter18 сам рисует весь пункт управления, поэтому они будут конфликтовать.
+ .
+ Это бета-версия. Если что-то не работает, отправьте нам крашлог из настроек, и мы всё исправим.
+ .
+ .
+ Repo: https://repo.ya-ebal.mom
+Maintainer: evgeniy558
+Author: evgeniy558
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+Architecture: iphoneos-arm64e
+Version: 3.0-beta
+Installed-Size: 22808
+Filename: debs/com.evgeniy558.controlcenter18_3.0-beta_iphoneos-arm64e.deb
+Size: 6113248
+MD5sum: 8fa212b2d5077ab9b6e6a8c41dde072f
+SHA1: 57fd2a6c99b4181a81ef365c67c4ea107e9c3923
+SHA256: b28af66d4124365ef4d1865f3bf251c845e3ec547c249e5ce0fdd07ac83f4f03
+
+Package: com.hierarch.dykiller
+Name: DYKiller
+Description: 抖音 UI 增强插件（模块化 hook 框架）
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Maintainer: hierarch
+Author: hierarch
+Priority: optional
+Architecture: iphoneos-arm64e
+Version: 0.7.7
+Installed-Size: 5168
+icon: https://huayuarc.github.io/icon/douyin.jpg
+Filename: debs/com.hierarch.dykiller_0.7.7_iphoneos-arm64e.deb
+Size: 1263984
+MD5sum: e73a187f07d426c115acddd9c1877089
+SHA1: ae065cfa8e0680dc3fb5d6247e59021ea7ff55d2
+SHA256: 750ba83f7d8e03fbc6edf07b355e9b40900e63ab0df415dba0afebcad8a91fbb
+
+Package: com.hoangdus.lowpowersleep
+Name: 锁屏自动低电量
+Description: 锁屏时自动打开低电量模式
+Maintainer: Hoangdus
+Author: Hoangdus
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3)
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Installed-Size: 208
+icon: https://huayuarc.github.io/icon/lowpowersleep.png
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.hoangdus.lowpowersleep_0.0.1_iphoneos-arm64e.deb
+Size: 12848
+MD5sum: c01898ea9a3ab204e730f91636ad5b71
+SHA1: 8574e4a868411ea97d39fc492b215649664a9db3
+SHA256: 55e32512e775142c8784037742fa6d22df1ca282715101300c4c94637e223d7f
+
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal(roothide)
+Icon: https://sini921.github.io/repo/sileodepiction/icon/libgcuniversal.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/libgcuniversal/js.json
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Description: 有些插件需要这个依赖（通过RootHide Patcher转换）
+Maintainer: MrGcGamer
+Author: MrGcGamer
+Section: 插件依赖
+Tag: role::developer
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Installed-Size: 380
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 55736
+MD5sum: 494dca0da51bb666666d03afac8b604f
+SHA1: 8b8ce7d84234ed94e7f4546f86cb18fcb6a82485
+SHA256: 01cf18b192979a005dd7df28f82cef39ff6068364cbaf0f816eaeb79c7732ddd
+
+Package: com.sini.power4options
+Version: 3.0-1
+Architecture: iphoneos-arm64
+Author: XsF1re
+Depends: mobilesubstrate, preferenceloader
+Name: Power4Options Reborn(rootless)
+Description: 点击关机滑块按钮切换更多功能
+icon: https://sini921.github.io/repo/sileodepiction/icon/reboot.png
+Section: 越狱插件
+Filename: debs/com.sini.power4options_3.0-1_iphoneos-arm64.deb
+Size: 71100
+MD5sum: a232f62364bc040b4c6d5b54cd9bcd1d
+SHA1: daa6c68729227090c73a369396f27ded3be62148
+SHA256: c666aaa0fac1036662a3ab2b8e651cdf6c5be4e65298539bd6326d8884467f31
+
+Package: com.spark.snowboard.ui
+Name: SnowBoard UI Extension
+Depends: mobilesubstrate, com.spark.snowboard (>> 1.2.22)
+Description: UI扩展
+icon: https://sini921.github.io/repo/sileodepiction/icon/snowboard.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/ui/js.json
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.3.0~Beta2-rootless
+Installed-Size: 476
+Filename: debs/com.spark.snowboard.ui_1.3.0~Beta2-rootless_iphoneos-arm64.deb
+Size: 65808
+MD5sum: fc8e96961f61ec44907d76f89f6d4173
+SHA1: 2aee846b92b522fac4218f7db75d6e0e20854881
+SHA256: f1e99e8387d76d873a952482400645d589b343fe4a48456a6477691173917047
+
+Package: com.spark.snowboard
+Name: SnowBoard
+Depends: mobilesubstrate, preferenceloader
+Description: 滑雪板主题引擎
+icon: https://sini921.github.io/repo/sileodepiction/icon/snowboard.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/snowboard/js.json
+Maintainer: Spark
+Author: Spark & Dennis D. Bednarz
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.5.37-Beta4-rootless
+Installed-Size: 3268
+Filename: debs/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64.deb
+Size: 1124416
+MD5sum: 01138abc4ab915ad3f10df1c7ca643fc
+SHA1: e407a5c00653114eeb00fcaf559768a4dcb7e86d
+SHA256: d2652375467aa8e3f4024d099570a3d9e2d04cb1e7279482cc0df3b17bcfa6df
+
+Package: com.summit.h5ggapp
+Name: H5GG悬浮版
+Description: H5GG跨进程iOS15+悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Section: Tweaks
+Depends: firmware (>= 5.0), mobilesubstrate, rootless-compat
+Conflicts: 
+Replaces: 
+Priority: optional
+Architecture: iphoneos-arm64e
+Author: H5GG
+dev: 
+Depiction: 
+Maintainer: H5GG
+Icon: https://mlgm66.github.io/icon/h5gg.png
+Version: 7.9.1
+Filename: debs/com.summit.h5ggapp_7.9.1_iphoneos-arm64e.deb
+Size: 2104380
+MD5sum: 015119677d19b72ad5350585dafea3c0
+SHA1: 0ed8edaeab8d1ec1b9982068ab28eeab9c618e03
+SHA256: 7e69e53054e80af1ee8e32a5318c607f2836b88be42a161dc45d68171505d361
+
+Package: com.wkk.cask3
+Version: 1.0.3
+Section: Tweaks
+Maintainer: wkk
+Depends: firmware (>= 14.0)
+Replaces: com.ryannair05.cask2
+Architecture: iphoneos-arm64e
+Installed-Size: 840
+Name: Cask 3
+Author: Ryan Nair
+Icon: https://s1.imagehub.cc/images/2025/12/30/45d1db8e1c9e7ff0bcb522d2668e026e.png
+Sponsor: wkk
+Description: 给所有App的菜单上下滚动加入动画效果，已汉化。
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.wkk.cask3_1.0.3_iphoneos-arm64e.deb
+Size: 336232
+MD5sum: 1873baaf5fadc34f29ce26be1917aed8
+SHA1: 2d5d68070f54b006cc5738f82fa80fbe7b64548b
+SHA256: 0aad21de100166c25375780f2481d2b18c5744ff4c1e9fd19a8992797be4e313
+
+Package: com.wkk.ccborder15
+Version: 1.1.2
+Description: 不支持iOS16！iOS16用源里的另一款。类似iOS18样式的控制中心。
+Section: 插件
+Maintainer: wkk
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64e
+Installed-Size: 172
+Name: CCBorder15
+Author: fiore
+Icon: https://s1.imagehub.cc/images/2025/01/21/b5fcd38fb9f974d8467fc93c3aa7902f.png
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.wkk.ccborder15_1.1.2_iphoneos-arm64e.deb
+Size: 18946
+MD5sum: 557f486f068a38ea811275ec209d7ec0
+SHA1: 3008d30a4481b1627ced73b021ea3575cdf71e54
+SHA256: 683f9c1ac98f0cb9dc7489ce22cf3470fb05f092bf673966c47a1cf8a1ed8067
+
+Package: com.wkk.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Description: 使用自定义视频为锁屏与桌面壁纸。
+Maintainer: Traurige & SINI
+Author: Traurige & SINI
+Section: Tweaks
+Icon: https://sini921.github.io/repo/sileodepiction/icon/eneko.png
+Architecture: iphoneos-arm64e
+Version: 1.4-5
+Installed-Size: 628
+Filename: debs/com.wkk.eneko_1.4-5_iphoneos-arm64e.deb
+Size: 208492
+MD5sum: 01356d377c12f67f268f9309c48fd73e
+SHA1: c65b18caa4cadb43a5ebd43a162a9d98458555cf
+SHA256: 3c0fad4fe8fb079031dc72bbae1d879a114fc4340e2a68d7444c07ac4a2277b4
+
+Package: com.wkk.insulation
+Name: insulation
+Description: 解除温控，一切从简即可。代码来自开源项目：https://github.com/be-huge/insulation 进行简单维护
+Maintainer: doimty
+Author: be-huge & doimty
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.31
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Installed-Size: 628
+Filename: debs/com.wkk.insulation_0.1.31_iphoneos-arm64e.deb
+Size: 50524
+MD5sum: 1a928b70832c8b0093182bd85680e74e
+SHA1: b880f07b3f6cbc72415ee86fa42fdad1befff52a
+SHA256: 001f739496bfc4e5014dfd29645682e7d6eaeb732e4b6c34b31daf2b83320baa
+
+Package: com.xx.qqhooks
+Name: QQ 防撤回图层
+Description: QQ 多功能插件
+ * 插件位于 QQ 设置内
+ * 支持防撤回/机型伪装/语音娱乐/闪照
+Maintainer: 𝙓
+Author: 𝙓
+Section: 应用破解
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.6
+Installed-Size: 1032
+Conflicts: com.xx.qqhook
+icon: https://TrollStoreX.Github.io/sileodepiction/QQ/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/QQ/tuceng.json
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.xx.qqhooks_1.6_iphoneos-arm64e.deb
+Size: 3072402
+MD5sum: 03212f1ba161d5ce152ed18ca5e6b816
+SHA1: 1bb843a5a265ff5b475a703446aa07978852dddf
+SHA256: 09ec4ba51841bccb275a14d6805b45233d049ffdb0254187bd5b838fe9fda616
+
+Package: preferenceloader.rootless.tops
+Description: 越狱依赖 PreferenceLoader
+ * 系统设置内插件选项置顶
+Version: 2.2.7
+Maintainer: zp,Dustin Howett
+Author: Dustin Howett
+Architecture: iphoneos-arm64e
+Name: PreferenceLoader Top
+Conflicts: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Replaces: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Provides: preferenceloader (= 2.2.6), preferenceloader.rootless, preferenceloader.rootless.top
+Section: 依赖
+Installed-Size: 337
+icon: https://TrollStoreX.Github.io/sileodepiction/PreferenceLoader/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/PreferenceLoader/js.json
+Filename: debs/preferenceloader.rootless.tops_2.2.7_iphoneos-arm64e.deb
+Size: 12440
+MD5sum: c1da1a9d475640512ad1f561440406a0
+SHA1: 937ff7c5d12a609d5dd17a9b9f13a2fd53818d16
+SHA256: b1251ce6e3e07772c01dc14feb72eeeff21a2b1f971f438623b0cf50bfa67c52
+
+Package: ws.hbang.newterm33
+Name: NewTerm 3 Beta汉化版
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Recommends: gettext-localizations, iterm2-shell-integration, zsh-autosuggestions, zsh-syntax-highlighting
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2
+Replaces: ws.hbang.newterm, ws.hbang.newterm2
+Description: Powerful terminal app for iOS
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Tweaks
+Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
+Depiction: https://chariz.com/get/newterm-beta
+Support: https://hashbang.productions/support/
+Tag: compatible_min::ios14.0
+Architecture: iphoneos-arm64e
+Version: 3.0~beta1-2048
+Installed-Size: 25736
+Filename: debs/ws.hbang.newterm33_3.0~beta1-2048_iphoneos-arm64e.deb
+Size: 5349780
+MD5sum: 1b890ef1936244d36b12c05c45432811
+SHA1: 29fa9002676693bef22abf6efa3803a493d42fb1
+SHA256: 7098c14d522364d61bccab347aa600b32cdbafbeb10197d2753fa729a078be62
+
 Package: zhuti.ios.ios26
 Version: 1.0
 Section: 系统主题

@@ -14,11 +14,13 @@ build_repo.py —— 自动为 Sileo 源生成索引
 """
 import os
 import re
+import io
 import sys
 import shutil
 import hashlib
 import bz2
 import gzip
+import tarfile
 import subprocess
 import tempfile
 
@@ -38,6 +40,23 @@ def run(args, **kw):
 
 
 def read_control(path):
+    """读取 deb 的 control。
+
+    有些包（如 byg.iosios.net 系列）在归档里把 control 的权限设成 000，
+    ``dpkg-deb -I`` 在普通用户下会 Permission denied（GitHub Actions 即如此）。
+    这里直接从 control.tar.* 里按成员名读取内容，不经过文件系统权限，更稳。
+    """
+    try:
+        ctrl_tar = run(["dpkg-deb", "--ctrl-tarfile", path])
+        with tarfile.open(fileobj=io.BytesIO(ctrl_tar), mode="r:*") as tf:
+            for member in tf.getmembers():
+                base = os.path.basename(member.name)
+                if base == "control" and member.isfile():
+                    f = tf.extractfile(member)
+                    return f.read().decode("utf-8", "replace") if f else ""
+    except Exception:
+        pass
+    # 兜底：仍尝试 dpkg-deb
     return run(["dpkg-deb", "-I", path, "control"]).decode("utf-8", "replace")
 
 
