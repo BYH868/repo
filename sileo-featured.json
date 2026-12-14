@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {
+      "url": "https://BYH868.github.io/repo/banner.png",
+      "title": "AppTools 15-17 (Rootless) v2.9.5",
+      "package": "com.flex2areo.apptools15rootless",
+      "hideShadow": false
+    }
+  ]
+}
