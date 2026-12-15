@@ -33,6 +33,25 @@ MD5sum: bbe72e5b1520764c08e9f2daca1ef074
 SHA1: 32b9d180394f4aee5b3586284237a4a0409504cf
 SHA256: 1fb5ac6e5739c38e325b37251c4d0377695c294cc9e256a1f1d9d78ad98f8399
 
+Package: byg.iosios.net.apppad
+Version: 1.1.3
+Section: 系统增强
+Maintainer: 搬运工
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull
+Architecture: iphoneos-arm64
+Installed-Size: 172
+Name: 平板应用强制全屏/竖横屏
+Author: PoomSmart
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 在ipad上任意应用强制全屏/强制竖横屏，iPhone应该无效，请自己测试，无效就缷载！搬运工源，永远免费！
+Filename: debs/byg.iosios.net.apppad_1.1.3_iphoneos-arm64.deb
+Size: 7112
+MD5sum: 9ca22cbddbf4abbbd83aade8a4bc59e9
+SHA1: 20eef5bd058bd0ebb2af2aa79ec3098cc8d74e04
+SHA256: 9e969efba76eeb01a2a327f64d884b5471db7eb0876f7289e116786f8fd4f728
+
 Package: byg.iosios.net.ersatz
 Version: 1.0.1
 Section: 系统增强
