@@ -325,6 +325,25 @@ MD5sum: c01898ea9a3ab204e730f91636ad5b71
 SHA1: 8574e4a868411ea97d39fc492b215649664a9db3
 SHA256: 55e32512e775142c8784037742fa6d22df1ca282715101300c4c94637e223d7f
 
+Package: com.local.screenrecord4k60
+Name: 录屏4K60 实验版（汉化）
+Version: 0.2.0
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.5), firmware (<< 16.4.2)
+Architecture: iphoneos-arm64
+Maintainer: Local
+Author: Local
+Description: 为 iPhone 13 Pro Max (iOS 15.5) 与 iPhone 14 Pro Max (iOS 16.4.1) 提供的实验性 4K 输出与 60fps 编码器参数提示。
+ 运行时会进行 API 检测，并不能保证实现原生 4K60 录制。
+ 本版本已汉化包信息与内置日志；实际录屏仍依赖系统 replayd，参数设置被系统拒绝时会自动回退到原始输出。
+Depiction: 汉化版：注入系统录屏进程 replayd，hook RPMovieWriter 调整编码参数（分辨率、码率 50Mbps、期望帧率 60fps）。注意：源画面为缩放而非原生 4K 采集，属实验性质，不保证生效。日志与描述已中文化，原始功能逻辑未改动。
+Installed-Size: 198
+Filename: debs/com.local.screenrecord4k60_0.2.0_iphoneos-arm64.deb
+Size: 11270
+MD5sum: 2f6cb010915eaf4e8e883b920be1f199
+SHA1: 2ce74f7b5d311b65e4978a4f15e3b5f05c9ead74
+SHA256: 96274692cd765498d422b5af33b954f59492004c978203f9497f5f2ab9dffb79
+
 Package: com.mrgcgamer.libgcuniversal
 Name: LibGcUniversal(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/libgcuniversal.png
