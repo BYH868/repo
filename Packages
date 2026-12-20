@@ -345,6 +345,22 @@ MD5sum: c01898ea9a3ab204e730f91636ad5b71
 SHA1: 8574e4a868411ea97d39fc492b215649664a9db3
 SHA256: 55e32512e775142c8784037742fa6d22df1ca282715101300c4c94637e223d7f
 
+Package: com.local.screenrecord4k60
+Name: ScreenRecord4K60 Experimental
+Description: Experimental 4K output and 60 fps encoder hints for iPhone 13 Pro Max on iOS 15.5 and iPhone 14 Pro Max on iOS 16.4.1. Runtime API checks required; not a guaranteed native 4K60 recorder.
+Maintainer: Local
+Author: Local
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.5), firmware (<< 16.4.2)
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 198
+Filename: debs/com.local.screenrecord4k60_0.2.0_iphoneos-arm64.deb
+Size: 9992
+MD5sum: b3416a55f93cfcaa005f7d6bf131e3f9
+SHA1: bb25cce732e90e6686f579478cdd4128f62ced43
+SHA256: fa2a3bbddcfab7567f281ce05ad88bc88a78e8cdca656e8ae57509d17db8839f
+
 Package: com.mrgcgamer.libgcuniversal
 Name: LibGcUniversal(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/libgcuniversal.png
