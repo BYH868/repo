@@ -509,6 +509,23 @@ MD5sum: 1a928b70832c8b0093182bd85680e74e
 SHA1: b880f07b3f6cbc72415ee86fa42fdad1befff52a
 SHA256: 001f739496bfc4e5014dfd29645682e7d6eaeb732e4b6c34b31daf2b83320baa
 
+Package: com.wkk.kunicondance
+Name: KunIconDance
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Maintainer: wkk
+Author: wkk
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64e
+Version: 1.0-1
+Installed-Size: 352
+Filename: debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64e.deb
+Size: 63360
+MD5sum: bbdd8290550d0fe3a74035b5efd8e236
+SHA1: d988258e7e9e3870d0f0b5cfdeedcfc86c7b0111
+SHA256: 6a1b7e970061b9b67a56fdf0ba0660ec335b02eb55a994be012a03ba0d999f1b
+
 Package: com.xx.qqhooks
 Name: QQ 防撤回图层
 Description: QQ 多功能插件
