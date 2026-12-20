@@ -15,6 +15,26 @@ MD5sum: f44d8faf40cbe80490ff9814d8799f4a
 SHA1: ecf894b022f509a91c35e63d2ed170c23f2699d5
 SHA256: 7ef4087d3159052416e1f95b279047694d5f3c9181068f5ba1ba29d3f7b35d59
 
+Package: com.rein.petdfyvoice
+Name: 大肥鱼之神
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: Rein
+Author: Rein
+Description: 总要玩一条肥鱼吧~
+ 成年鱼在未成年鱼帮助下安装使用
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Icon: https://repo.susubaby.cn/icons/PetDFY.png
+Installed-Size: 15378
+Conflicts: com.ojbkclub.petdfy
+Replaces: com.ojbkclub.petdfy
+Filename: debs/PetDFY-1.3.0-roothide.deb
+Size: 4438764
+MD5sum: d1d9bc8d3afba8bd563456e3e7147e62
+SHA1: 0a91fc14b8cd3b77a9f69ce24282e939191bb0c2
+SHA256: 22d3caf4407a9f44983f76a4a2d3c6184fe816fb54ad35e1266cc80099b1eb75
+
 Package: byg.iosios.net.3dappversionspoofer
 Version: 2.1.1-1
 Section: 杂七杂八
