@@ -1,3 +1,27 @@
+Package: com.promotion.120hz
+Name: ProMotion 120Hz
+Author: 无尽伤痛都锁进黑夜
+Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制
+ * 支持 Rootless、RootHide 越狱
+ * 支持 NathanLR、BootStrap 半越狱
+ * 支持 iPhone 13 Pro 及以上 ProMotion 设备
+Depends: mobilesubstrate
+Maintainer: 小白
+Section: 120hz
+Tag: supports::roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.0-76+debug
+Installed-Size: 180
+Icon: https://TrollStoreX.Github.io/sileodepiction/120hz/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/120hz/js.json
+Conflicts: com.promotion120
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/120.deb
+Size: 16560
+MD5sum: 434085ca58cc7f7f048ce783ef4e8890
+SHA1: 914d7c5f48d458503436060a03a7264c9d9826f3
+SHA256: 02fbed0bf9a1dfa3eaf34060564c0768e0cba84b0a7c045804d34a0161619599
+
 Package: com.flex2areo.apptools15rootless
 Name: AppTools15-17(Rootless)
 Depends: mobilesubstrate
