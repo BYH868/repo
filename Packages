@@ -150,6 +150,24 @@ MD5sum: afa4768daf65e92b047a25f38824c693
 SHA1: 897333e9f9713c50a06ef20d31c210ff3e3c8679
 SHA256: d36571c6ed51861c7a2f82389f43e96b2f82ad41a10a5b147dce102214d5a5a3
 
+Package: byg.iosios.net.jibocleaner
+Version: 1.6.0
+Section: 系统增强
+Maintainer: 搬运工
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Installed-Size: 3728
+Name: 垃圾清道夫
+Author: 季伯腾
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫！安装后插件图标在桌面，并不一定每个人都能扫描出那么多垃圾，因机而异。删除之后数据会先在回收站，可以确认没问题后再彻底删除！数据无价，可以先试试！
+Filename: debs/byg.iosios.net.jibocleaner_1.6.0_iphoneos-arm64.deb
+Size: 3001586
+MD5sum: 792c5fd64f3864de3999b88ae3e654b8
+SHA1: af91c8e9ca4ef27dc04cff8378953cd6ff842226
+SHA256: 79f64fd924dc5efc33290b2ec7796ca1a8d7adc8336ee61d91717a5abeaf4f16
+
 Package: byg.iosios.net.lowpowerbannertips-rootless
 Version: 1.1-3
 Section: 系统增强
