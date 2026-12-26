@@ -241,6 +241,28 @@ MD5sum: 25aaf6cd1f1ac9688d7e19d8a16292a8
 SHA1: 817c71158ad995d73ff70ccb826e478e469d2046
 SHA256: e061ff69e1a98ad938ba97a1d6662e548c2b434497d6d85a89c7a32f9a02494d
 
+Package: cn.zqbb.fix120hz
+Name: Hello 120Hz
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+Architecture: iphoneos-arm64e
+Version: 3.3.3-3
+Installed-Size: 1216
+Filename: debs/cn.zqbb.fix120hz_3.3.3-3_iphoneos-arm64e.deb
+Size: 413408
+MD5sum: 98811b3beab76487759c0aa8a807be99
+SHA1: f452915a76eb552da9eec8ebb7e8f633cab8635f
+SHA256: 07ce9907b66f0427b8c4409dab4523f65fa246012f0ecbe6cf28fd97eb02136c
+
 Package: com.charlieleung.liquidify
 Name: 88液态玻璃
 Description: 88液态玻璃
