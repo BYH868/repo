@@ -263,6 +263,23 @@ MD5sum: 98811b3beab76487759c0aa8a807be99
 SHA1: f452915a76eb552da9eec8ebb7e8f633cab8635f
 SHA256: 07ce9907b66f0427b8c4409dab4523f65fa246012f0ecbe6cf28fd97eb02136c
 
+Package: cn.zqbb.hello.bundleid
+Name: HelloBundleID
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64e
+Version: 1.6.1-5
+Installed-Size: 10780
+Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_iphoneos-arm64e.deb
+Size: 2962200
+MD5sum: b7c82b74436c4f6f8d48a1c5e1ba4296
+SHA1: 03c10edd63dc35e68c584bdcd6538b2cca294aed
+SHA256: 90bb548545c8c7398cce4828ac8ffb79fca9902e943d0abea2bd55a4243af200
+
 Package: cn.zqbb.hello.keyboard.ai
 Name: Hello 键盘侠 (roothide)
 Description: Quickly activate AI mode.
