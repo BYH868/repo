@@ -299,6 +299,24 @@ MD5sum: ca14c1e720358597e634ef3507b327de
 SHA1: f199bc5abbc73677d1d049da9a5414646ccdc0d6
 SHA256: 4760db713f0d7920df143d435bf8631616f0c67b5523971ec0bdf64850ed1f5e
 
+Package: cn.zqbb.hello.memorystatus
+Description: Set memorystatus to avoid being killed by the system
+Maintainer: zqbb
+Author: zqbb
+Name: Hello Memory Status
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
+Section: zqbb Tweaks
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+Architecture: iphoneos-arm64e
+Version: 3.9.0-6
+Installed-Size: 11476
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-6_iphoneos-arm64e.deb
+Size: 3067422
+MD5sum: 0a8166686c3529ec23b0a90d84284f52
+SHA1: 513746c673a8e121ea1545774a4f94fbc1d3a119
+SHA256: dac5ef408317bac05ba7e93f52764990564b9b576ee9c1fe7e60e4b9a1b6ed51
+
 Package: cn.zqbb.hello.qactions
 Name: Hello QActions
 Description: 通过锁屏界面的手电筒和相机快速调用指定APP快捷操作，体验一键直达。
