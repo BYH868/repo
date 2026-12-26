@@ -719,6 +719,21 @@ MD5sum: 03212f1ba161d5ce152ed18ca5e6b816
 SHA1: 1bb843a5a265ff5b475a703446aa07978852dddf
 SHA256: 09ec4ba51841bccb275a14d6805b45233d049ffdb0254187bd5b838fe9fda616
 
+Package: com.zzfilter.zhuanzhuan
+Name: ZZFilter 转转筛选
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: ZZFilter
+Author: ZZFilter
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Description: 转转 App 商品筛选与抓取增强插件，支持 iPad/平板、成色、电池、系统版本、容量等条件筛选，悬浮窗实时显示抓取结果。
+Filename: debs/com.zzfilter.zhuanzhuan_1.0.0_iphoneos-arm64e.deb
+Size: 56206
+MD5sum: 103db2b72f87c4043dc654efc8b9ccb5
+SHA1: e1432c7ff851c0b9a61e5a049f713541e0d66078
+SHA256: 877013b632b4b3ccfb96b9e42cab9e977d96c21e5cbcd07de57e27288c0a1ec0
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-15
