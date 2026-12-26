@@ -263,6 +263,25 @@ MD5sum: 98811b3beab76487759c0aa8a807be99
 SHA1: f452915a76eb552da9eec8ebb7e8f633cab8635f
 SHA256: 07ce9907b66f0427b8c4409dab4523f65fa246012f0ecbe6cf28fd97eb02136c
 
+Package: cn.zqbb.hello.keyboard.ai
+Name: Hello 键盘侠 (roothide)
+Description: Quickly activate AI mode.
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+Conflicts: com.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.6.6-3
+Installed-Size: 11100
+Filename: debs/cn.zqbb.hello.keyboard.ai_6.6.6-3_iphoneos-arm64e.deb
+Size: 2812288
+MD5sum: ca14c1e720358597e634ef3507b327de
+SHA1: f199bc5abbc73677d1d049da9a5414646ccdc0d6
+SHA256: 4760db713f0d7920df143d435bf8631616f0c67b5523971ec0bdf64850ed1f5e
+
 Package: com.charlieleung.liquidify
 Name: 88液态玻璃
 Description: 88液态玻璃
