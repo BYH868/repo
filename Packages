@@ -499,6 +499,23 @@ MD5sum: c01898ea9a3ab204e730f91636ad5b71
 SHA1: 8574e4a868411ea97d39fc492b215649664a9db3
 SHA256: 55e32512e775142c8784037742fa6d22df1ca282715101300c4c94637e223d7f
 
+Package: com.jiboteng.jiboyetai
+Name: 季伯液态 ios 27
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Maintainer: winaviation-tweaks—季伯腾
+Author: winaviation-tweaks—季伯腾
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.4
+Installed-Size: 3772
+Filename: debs/com.jiboteng.jiboyetai_2.4_iphoneos-arm64e.deb
+Size: 986016
+MD5sum: 1cd72313881146bf317967a1b1b93d48
+SHA1: 888b216d31fcced13851aff0a083d1db5af2f6a2
+SHA256: 2728e93264bbf2b7a5b4d37224a4645310aa8218e62fa817059213bc9870a2bf
+
 Package: com.local.screenrecord4k60
 Name: ScreenRecord4K60 Experimental
 Description: Experimental 4K output and 60 fps encoder hints for iPhone 13 Pro Max on iOS 15.5 and iPhone 14 Pro Max on iOS 16.4.1. Runtime API checks required; not a guaranteed native 4K60 recorder.
