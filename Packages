@@ -736,6 +736,24 @@ MD5sum: 03212f1ba161d5ce152ed18ca5e6b816
 SHA1: 1bb843a5a265ff5b475a703446aa07978852dddf
 SHA256: 09ec4ba51841bccb275a14d6805b45233d049ffdb0254187bd5b838fe9fda616
 
+Package: com.zx02.frame.rootless
+Version: 3.0.1-15.5ipad3-cn7
+Section: 杂七杂八
+Maintainer: 搬运工
+Conflicts: com.zx02.frame.ios13, com.zx02.frame.ios14
+Architecture: iphoneos-arm64
+Installed-Size: 4496
+Name: Frame 视频壁纸 (iPadOS 15.5 横屏修复+汉化)
+Author: Zerui Chen
+Sponsor: 搬运工
+Icon: h
+Description: 修复 iPad 横屏旋转后视频只铺左侧、右侧黑边的问题，汉化设置页与主页，Frame 的视频路径：/var/mobile/Documents/com.zx02/frame/videos
+Filename: debs/com.zx02.frame.rootless_3.0.1-15.5ipad3-cn7_iphoneos-arm64.deb
+Size: 2294792
+MD5sum: 6dd487a327a77e9f1f5d8f6e85063101
+SHA1: e864d17fadb0a56dea73f72ba94b6d84bb35dc96
+SHA256: 4206dda8dc6aab0ebae9b1a34b58b2df09eb59eeff14619e65b0df2570718263
+
 Package: com.zzfilter.zhuanzhuan
 Name: ZZFilter 转转筛选
 Version: 1.0.0
