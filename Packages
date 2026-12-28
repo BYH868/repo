@@ -769,6 +769,25 @@ MD5sum: 103db2b72f87c4043dc654efc8b9ccb5
 SHA1: e1432c7ff851c0b9a61e5a049f713541e0d66078
 SHA256: 877013b632b4b3ccfb96b9e42cab9e977d96c21e5cbcd07de57e27288c0a1ec0
 
+Package: dylv.liquidass
+Name: Liquid (Gl)ass
+Description: next level diarrhea
+Maintainer: dylv
+Author: dylv
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (<< 26.0), preferenceloader, com.opa334.libsandy (>= 1.1.6)
+Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
+Replaces: dylv.blurless, com.ngkhoi.liquidass27
+Conflicts: dylv.blurless, com.ngkhoi.liquidass27
+Architecture: iphoneos-arm64
+Version: 0.1.2t+r2
+Installed-Size: 10744
+Filename: debs/dylv.liquidass_0.1.2t+r2_iphoneos-arm64.deb
+Size: 4136654
+MD5sum: 3edcec91093ba77767a54dbb3f630a68
+SHA1: 95f2991a26c1284db43058f8d285d13bc18ae8cf
+SHA256: 0e84a274899bdff995906bb5a1cf7955422b7d435152dce469b0e5ba63c28e28
+
 Package: org.coolstar.sileo
 Name: Sileo
 Version: 2.5.1-15
