@@ -553,6 +553,22 @@ MD5sum: 494dca0da51bb666666d03afac8b604f
 SHA1: 8b8ce7d84234ed94e7f4546f86cb18fcb6a82485
 SHA256: 01cf18b192979a005dd7df28f82cef39ff6068364cbaf0f816eaeb79c7732ddd
 
+Package: com.ngkhoi.26home
+Name: 26Home
+Depends: mobilesubstrate
+Description: iOS 26 Homescreen customization.
+Maintainer: ngkhoi
+Author: ngkhoi
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.7
+Installed-Size: 28608
+Filename: debs/com.ngkhoi.26home_1.1.7_iphoneos-arm64e(1).deb
+Size: 19917680
+MD5sum: c6de165ba68a5cb845af20e8613a0c30
+SHA1: 112019be64aecc850e6e5a44fbd0cd3735cc3fe2
+SHA256: e2e6add4f90d7592cf4202a76a16aeb367ea499cda0f275649542ff18be70c6e
+
 Package: com.sini.power4options
 Version: 3.0-1
 Architecture: iphoneos-arm64
