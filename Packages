@@ -532,6 +532,26 @@ MD5sum: b3416a55f93cfcaa005f7d6bf131e3f9
 SHA1: bb25cce732e90e6686f579478cdd4128f62ced43
 SHA256: fa2a3bbddcfab7567f281ce05ad88bc88a78e8cdca656e8ae57509d17db8839f
 
+Package: com.mg.adskips
+Name: AdSkip 跳过启动广告
+Description: 快速跳过开屏广告
+ * 适配大多数应用，具体自测
+ * 插件注入 com.apple.UIKit，有冲突自行禁用
+Maintainer: M哥
+Author: M哥
+Section: 应用破解
+Architecture: iphoneos-arm64e
+Version: 3.3.0
+Installed-Size: 144
+Icon: https://TrollStoreX.Github.io/sileodepiction/AdSkip/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/AdSkip/js.json
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.mg.adskips_3.3.0_iphoneos-arm64e.deb
+Size: 31830
+MD5sum: 78bf2af4d426bcc5c6b0c1534dc73f68
+SHA1: f3723251527ee91551dcb69a7f2c6ac9a27030b3
+SHA256: 64b4e7670e7e7af5249099b3774ed4fe97218bb0ab455c81f66d7e4549cbc6ed
+
 Package: com.mrgcgamer.libgcuniversal
 Name: LibGcUniversal(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/libgcuniversal.png
